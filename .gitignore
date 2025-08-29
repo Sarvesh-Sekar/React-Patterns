@@ -2,6 +2,7 @@
 
 # dependencies
 /todo/node_modules
+singleton-pattern/node_modules
 /.pnp
 .pnp.js
 
